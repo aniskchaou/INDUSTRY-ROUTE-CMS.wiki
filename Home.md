@@ -1,5 +1,5 @@
 <p align="center">
-<img  src="https://github.com/aniskchaou/INDUSTRY-ROUTE-CMS/logo.png"/>
+<img  src="https://github.com/aniskchaou/INDUSTRY-ROUTE-CMS/blob/master/logo.png"/>
 </p>
 
 
