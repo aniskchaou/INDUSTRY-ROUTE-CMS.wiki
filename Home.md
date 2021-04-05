@@ -10,6 +10,10 @@ This website contains 4 sections :
  - Blog
  - Contact
  - About Us
+
+## Demo
+[http://industryroute.byethost9.com/](http://industryroute.byethost9.com/)
+
 ## Benefits
 
 ***Online Presence 24/7**
